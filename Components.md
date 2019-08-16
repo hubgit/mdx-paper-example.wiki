@@ -1,5 +1,3 @@
-# Components
-
-## Charts
+# Charts
 
 * http://recharts.org
